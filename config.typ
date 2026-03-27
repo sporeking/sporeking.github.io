@@ -4,6 +4,7 @@
   header-links: (
     "/": "Home",
     "/publication/": "Publications",
+    "/projects/": "Projects",
     // "/docs/": "Docs",
     // "/blog/": "Blog",
     // "/cv/": "CV",
