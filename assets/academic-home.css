@@ -1,0 +1,38 @@
+/* A narrow text column and an outer margin, as on the Typst homepage. */
+:root { color-scheme: light dark; --paper: #fffff8; --ink: #111; }
+@media (prefers-color-scheme: dark) { :root { --paper: #151515; --ink: #ddd; } }
+* { box-sizing: border-box; }
+body {
+    max-width: 78rem;
+    margin: 0 auto;
+    padding: 1.2rem 7% 4rem 12.5%;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1.19rem/1.45 'Palatino Linotype', Palatino, Georgia, serif;
+}
+nav { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
+a { color: inherit; text-underline-offset: .14em; }
+nav a { text-decoration: none; padding-block: .15rem; }
+nav a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; background: var(--paper); }
+main { width: 65%; margin-top: 3.5rem; }
+h1, h2 { font-weight: normal; font-style: italic; line-height: 1.15; }
+h1 { margin: 0 0 1.5rem; font-size: clamp(1.85rem, 3vw, 2.35rem); }
+h1 [lang=zh] { white-space: nowrap; font-style: normal; }
+h2 { margin: 1.6rem 0 .65rem; font-size: 1.6rem; }
+p, ul { margin: .7rem 0; }
+ul { padding-left: 1.4em; }
+li + li { margin-top: .35em; }
+.line { display: block; }
+main > section:first-child { position: relative; }
+.marginnote { position: absolute; left: 107%; top: 4.3rem; width: 48%; font-size: .92rem; overflow-wrap: anywhere; }
+.marginnote img { display: block; width: min(100%, 10rem); height: auto; margin-bottom: .55rem; }
+.job { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1em; }
+.job em { white-space: nowrap; }
+@media (max-width: 760px) {
+    body { padding: 1rem 5% 3rem; }
+    main { width: 100%; margin-top: 2.5rem; }
+    .marginnote { position: static; width: auto; margin: .8rem 0; }
+}

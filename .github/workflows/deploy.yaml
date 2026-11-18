@@ -1,4 +1,4 @@
-name: Deploy Typst Site
+name: Deploy Scryer Prolog Site
 
 on:
   push:
@@ -21,10 +21,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
-      - name: Setup Typst
-        uses: typst-community/setup-typst@v4
-        # with:
-        #   version: "0.14.2" # 始终使用最新版以支持 HTML 导出
+      - name: Install Scryer Prolog
+        run: cargo install --locked --version 0.10.0 scryer-prolog
 
       - name: Build HTML
         run: make html
