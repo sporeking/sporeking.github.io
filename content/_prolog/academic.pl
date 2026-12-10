@@ -40,8 +40,12 @@ profile_header(person(Name, Han, Role, Bio, contact(Email, Photo), Affiliation, 
     Details = node(p, [], Lines),
     Supervisor = node(p, [], [text("Supervisor: "), node(a, [href=Url], [text(Advisor)])]),
     append("mailto:", Email, Mailto),
-    Note = node(aside, [class="marginnote", 'aria-label'="Contact"], [
+    Photo = photo(_, Caption),
+    Figure = node(figure, [], [
         Photo,
+        node(figcaption, [], [text(Caption)])]),
+    Note = node(aside, [class="marginnote", 'aria-label'="Contact"], [
+        Figure,
         node(div, [], [text("Email: "), node(a, [href=Mailto], [text(Email)])])]).
 
 line(Chars, node(span, [class="line"], [text(Chars)])).

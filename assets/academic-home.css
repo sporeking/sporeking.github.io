@@ -28,7 +28,9 @@ li + li { margin-top: .35em; }
 .line { display: block; }
 main > section:first-child { position: relative; }
 .marginnote { position: absolute; left: 107%; top: 4.3rem; width: 48%; font-size: .92rem; overflow-wrap: anywhere; }
-.marginnote img { display: block; width: min(100%, 10rem); height: auto; margin-bottom: .55rem; }
+.marginnote figure { width: min(100%, 18em); margin: 0 0 .55rem; }
+.marginnote img { display: block; width: 100%; height: auto; }
+.marginnote figcaption { margin-top: .35rem; font-size: .8rem; line-height: 1.35; opacity: .8; }
 .job { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1em; }
 .job em { white-space: nowrap; }
 @media (max-width: 760px) {

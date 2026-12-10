@@ -2,10 +2,9 @@
 
 profile(person(
     "Jiong-Da Wang", "王炯达", "PhD Student · LAMDA Group",
-    "I study neuro-symbolic learning, with a focus on agents that combine logic programming and machine learning.",
+    "My research interests lie in neuro-symbolic learning, with a focus on agents that combine logic programming and machine learning.",
     contact("wangjd@lamda.nju.edu.cn",
-        % Layout sample: NASA, Apollo 8, frame AS08-14-2383 (Earthrise).
-        photo('assets/profile-photo.jpg', "Earthrise seen from Apollo 8")),
+        photo('assets/photo1.jpg', "Taken in Vienna in October 2026, with St. Stephen's Cathedral in the background.")),
     affiliation("Nanjing University", "School of Intelligence Science and Technology",
         "State Key Laboratory of Novel Software Technology", "Suzhou, China"),
     advisor("Wang-Zhou Dai", "https://daiwz.net/")
